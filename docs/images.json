@@ -1,0 +1,42 @@
+{
+  "productId": 4,
+  "images": [
+    {
+      "file": "screen-01.png",
+      "url": "http://file.bysj.site/blog/java/44b5da41622b44af8447fc365ad41808.png",
+      "bytes": 697880,
+      "used": "https://file.bysj.site/blog/java/44b5da41622b44af8447fc365ad41808.png"
+    },
+    {
+      "file": "screen-02.png",
+      "url": "http://file.bysj.site/blog/java/e0f6687f95e34e3ea467b0d5786471a3.png",
+      "bytes": 3065172,
+      "used": "https://file.bysj.site/blog/java/e0f6687f95e34e3ea467b0d5786471a3.png"
+    },
+    {
+      "file": "screen-03.png",
+      "url": "http://file.bysj.site/blog/java/33ea2cc317e24dedb9a76dc933fa85d3.png",
+      "bytes": 926434,
+      "used": "https://file.bysj.site/blog/java/33ea2cc317e24dedb9a76dc933fa85d3.png"
+    },
+    {
+      "file": "screen-04.png",
+      "url": "http://file.bysj.site/blog/java/c5de2872e94a4dff89039c4d565e667a.png",
+      "bytes": 138783,
+      "used": "https://file.bysj.site/blog/java/c5de2872e94a4dff89039c4d565e667a.png"
+    },
+    {
+      "file": "screen-05.png",
+      "url": "http://file.bysj.site/blog/java/3269f5b9c6c14784bab7114cb0e66a3e.png",
+      "bytes": 218758,
+      "used": "https://file.bysj.site/blog/java/3269f5b9c6c14784bab7114cb0e66a3e.png"
+    },
+    {
+      "file": "screen-06.png",
+      "url": "http://file.bysj.site/blog/java/9648069618134f8a8c17a925b2b1593f.png",
+      "bytes": 285521,
+      "used": "https://file.bysj.site/blog/java/9648069618134f8a8c17a925b2b1593f.png"
+    }
+  ],
+  "video": null
+}

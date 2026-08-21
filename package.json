@@ -1,0 +1,18 @@
+{
+  "name": "graduation-phone-sales-4",
+  "version": "0.1.0",
+  "private": true,
+  "description": "基于 Vue + Element UI + Spring Boot 的手机销售管理系统源码 · 工坊 product=4",
+  "license": "MIT",
+  "homepage": "https://app.bysj.site/?page=products&product=4",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/babachen/graduation-phone-sales-4.git"
+  },
+  "keywords": [
+    "Spring Boot",
+    "Vue",
+    "毕业设计",
+    "展示仓"
+  ]
+}
